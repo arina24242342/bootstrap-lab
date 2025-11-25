@@ -1,0 +1,62 @@
+:root {
+  --primary-color: #6366f1;
+  --secondary-color: #8b5cf6;
+  --light-bg: #f0f4ff;
+}
+
+body {
+  background-color: var(--light-bg);
+}
+
+.navbar {
+  background-color: var(--primary-color) !important;
+}
+
+.sidebar {
+  background-color: #fff !important;
+  border-right: 1px solid #ddd;
+}
+
+.sidebar .nav-link {
+  color: var(--primary-color) !important;
+}
+
+.sidebar .nav-link:hover {
+  background-color: var(--light-bg);
+}
+
+h2 {
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--secondary-color);
+  padding-bottom: 10px;
+}
+
+.card {
+  border: 1px solid #e0e7ff;
+  max-width: 250px;
+  margin: 0 auto;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);
+}
+
+.card-img-top {
+  height: 350px;
+  object-fit: cover;
+}
+
+.btn-primary {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: var(--light-bg);
+  color: var(--primary-color);
+}
